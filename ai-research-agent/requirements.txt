@@ -1,0 +1,11 @@
+langchain
+langchain-google-genai
+google-generativeai
+tavily-python
+streamlit
+beautifulsoup4
+requests
+python-dotenv
+reportlab
+langgraph
+langchain-community
